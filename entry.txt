@@ -1,0 +1,1 @@
+When a bug will not reproduce, shrink the input until it fails reliably, then change one thing at a time until that smallest failing input passes.
